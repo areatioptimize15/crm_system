@@ -1,0 +1,7 @@
+
+# config.py
+
+MARIADB_HOST = "192.168.1.150"    
+MARIADB_USER = "usuario"
+MARIADB_PASSWORD = "1234"
+MARIADB_DATABASE = "crm"
